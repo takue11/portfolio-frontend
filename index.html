@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takudzwa Munene | Portfolio</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+      <a class="navbar-brand" href="#">Takudzwa Munene</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="jumbotron text-center">
+        <img src="assets/images/profile-placeholder.png" alt="Profile" class="rounded-circle" width="140" height="140">
+        <h1 class="display-4 mt-3">Takudzwa Munene</h1>
+        <p class="lead">Part 3 Computer Science Student</p>
+        <p>Welcome to my portfolio website. Here you can find my projects, skills, blog posts, and more!</p>
+        <a href="#projects" class="btn btn-orange mr-2">View Projects</a>
+        <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8 text-center">
+            <p>
+              Hello! I'm Takudzwa Munene, a Part 3 Computer Science Student passionate about technology, coding, and innovation. I’m always learning and growing in areas like data analytics, machine learning, and backend development.
+            </p>
+            <ul class="list-unstyled">
+              <li>Status: Part 3 CS Student</li>
+              <li>Location: Zimbabwe</li>
+              <li>Education Timeline: <span style="color:#FF7F11;">(Coming soon)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section bg-black">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <span style="font-size:2em;">📊</span>
+                <h5 class="card-title mt-2" style="color:#FF7F11;">Data Analytics</h5>
+                <p class="card-text">Python, Pandas, Excel</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <span style="font-size:2em;">🤖</span>
+                <h5 class="card-title mt-2" style="color:#FF7F11;">Machine Learning</h5>
+                <p class="card-text">scikit-learn, TensorFlow</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <span style="font-size:2em;">🖥️</span>
+                <h5 class="card-title mt-2" style="color:#FF7F11;">Backend Development</h5>
+                <p class="card-text">Node.js, Express, PostgreSQL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="row">
+          <!-- Category cards -->
+          <div class="col-md-3 mb-4">
+            <div class="card project-category-card" onclick="showCategory('ml')">
+              <img src="assets/images/ml.jpg" alt="Machine Learning" class="project-category-img">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="color:#FF7F11;">Machine Learning</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="card project-category-card" onclick="showCategory('da')">
+              <img src="assets/images/da.jpg" alt="Data Analytics" class="project-category-img">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="color:#FF7F11;">Data Analytics</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="card project-category-card" onclick="showCategory('backend')">
+              <img src="assets/images/backend.jpg" alt="Backend" class="project-category-img">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="color:#FF7F11;">Backend</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="card project-category-card" onclick="showCategory('fullstack')">
+              <img src="assets/images/fullstack.jpg" alt="Full Stack" class="project-category-img">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="color:#FF7F11;">Full Stack</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Project lists by category (toggle display) -->
+        <div id="project-lists" style="display:none;">
+          <div id="ml-projects" class="project-category-list" style="display:none;">
+            <h4 class="mt-4" style="color:#FF7F11;">Machine Learning Projects</h4>
+            <div class="card mb-3">
+              <div class="row no-gutters">
+                <div class="col-md-4">
+                  <img src="assets/images/loan-ml.jpg" class="card-img-top" alt="Loan Approval System">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Loan Approval System</h5>
+                    <p class="card-text">Predict loan approvals using ML algorithms. <a href="#" style="color:#FF7F11;">See Details</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Add more ML projects here -->
+          </div>
+          <div id="da-projects" class="project-category-list" style="display:none;">
+            <h4 class="mt-4" style="color:#FF7F11;">Data Analytics Projects</h4>
+            <div class="card mb-3">
+              <div class="row no-gutters">
+                <div class="col-md-4">
+                  <img src="assets/images/da-project.jpg" class="card-img-top" alt="Data Analytics Project">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Sales Dashboard</h5>
+                    <p class="card-text">Interactive dashboard for sales data analysis. <a href="#">See Details</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Add more DA projects here -->
+          </div>
+          <div id="backend-projects" class="project-category-list" style="display:none;">
+            <h4 class="mt-4" style="color:#FF7F11;">Backend Projects</h4>
+            <div class="card mb-3">
+              <div class="row no-gutters">
+                <div class="col-md-4">
+                  <img src="assets/images/backend-project.jpg" class="card-img-top" alt="Backend Project">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">API for E-commerce</h5>
+                    <p class="card-text">RESTful API for an online store. <a href="#">See Details</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Add more backend projects here -->
+          </div>
+          <div id="fullstack-projects" class="project-category-list" style="display:none;">
+            <h4 class="mt-4" style="color:#FF7F11;">Full Stack Projects</h4>
+            <div class="card mb-3">
+              <div class="row no-gutters">
+                <div class="col-md-4">
+                  <img src="assets/images/fullstack-project.jpg" class="card-img-top" alt="Full Stack Project">
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Portfolio Website</h5>
+                    <p class="card-text">Personal portfolio built with Node.js and Bootstrap. <a href="#">See Details</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Add more fullstack projects here -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section bg-black">
+      <div class="container">
+        <h2 class="section-title">Blog</h2>
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">How I Built My Portfolio</h5>
+            <p class="card-text">A quick write-up about building this portfolio using modern web tools. <a href="#">Read more</a></p>
+          </div>
+        </div>
+        <!-- Add more blog posts here -->
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title" style="color:#FF7F11;">Web Development</h5>
+                <p class="card-text">Building responsive and scalable websites.</p>
+                <p class="card-text"><small>Tools: HTML, CSS, JS, Node.js</small></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title" style="color:#FF7F11;">Data Analysis</h5>
+                <p class="card-text">Data cleaning, visualization, and reporting.</p>
+                <p class="card-text"><small>Tools: Python, Pandas</small></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title" style="color:#FF7F11;">Machine Learning</h5>
+                <p class="card-text">Predictive models and automation.</p>
+                <p class="card-text"><small>Tools: scikit-learn, TensorFlow</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section bg-black">
+      <div class="container text-center">
+        <h2 class="section-title">Resume / CV</h2>
+        <p>Download or preview my latest resume here. (Feature coming soon!)</p>
+        <a href="#" class="btn btn-orange">Download CV</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <form>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your Name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea class="form-control" id="message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-orange">Send Message</button>
+        </form>
+        <div class="mt-4">
+          <p>Or reach me on:</p>
+          <a href="https://wa.me/xxxxxxxxxx" target="_blank" class="btn btn-success btn-sm">WhatsApp</a>
+          <a href="https://linkedin.com/in/your-profile" target="_blank" class="btn btn-primary btn-sm">LinkedIn</a>
+          <a href="https://github.com/takue11" target="_blank" class="btn btn-dark btn-sm">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer text-center">
+      &copy; 2025 Takudzwa Munene
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
